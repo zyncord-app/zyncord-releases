@@ -1,4 +1,4 @@
-[![ZynCord: a Discord client built for voice](.github/assets/banner.svg)](https://github.com/zyncord-app/zyncord-releases/releases/latest)
+[![ZynCord 2.0: a Discord client built for voice](.github/assets/banner.svg)](https://github.com/zyncord-app/zyncord-releases/releases/latest)
 
 [![Latest release](https://img.shields.io/github/v/release/zyncord-app/zyncord-releases?style=flat-square&label=release&color=ff5fa2)](https://github.com/zyncord-app/zyncord-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/zyncord-app/zyncord-releases/total?style=flat-square&color=2b2b30)](https://github.com/zyncord-app/zyncord-releases/releases)
@@ -14,7 +14,7 @@ plugins and CSS themes. One exe, nothing to install.
 
 **[Download for Windows](https://github.com/zyncord-app/zyncord-releases/releases/latest)**
 
-[![ZynCord: the console, the grid, a profile card, messages, the booth theme](.github/assets/demo.gif)](.github/assets/demo.gif)
+[![ZynCord: the console, the grid, a profile card, messages, the settings, the booth theme](.github/assets/demo.gif)](.github/assets/demo.gif)
 
 > [!WARNING]
 > Modified clients are against Discord's Terms of Service.
@@ -22,6 +22,9 @@ plugins and CSS themes. One exe, nothing to install.
 
 ## What it does
 
+- **Looks like a terminal.** Numbered boxes with their title in the frame, monospace, text
+  controls (`[ leave ]`, `[x]`, `(•)`) and a bar with the keys that matter. The window can be
+  translucent, the desktop blurred behind it (Appearance → Window).
 - **Stereo.** Your mic (in stereo, or one input of your interface) and the output of your player
   or Voicemeeter go out together, left and right kept apart. Discord's own app has sent mono only
   since 2025.
