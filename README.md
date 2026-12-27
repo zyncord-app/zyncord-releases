@@ -51,7 +51,7 @@ plugins and CSS themes. One exe, nothing to install.
 
 ## Getting started
 
-1. Download `zyncord-rust.exe` from the [latest release](https://github.com/zyncord-app/zyncord-releases/releases/latest)
+1. Download `ZynCord.exe` from the [latest release](https://github.com/zyncord-app/zyncord-releases/releases/latest)
    and put it in a folder of its own, such as `Documents\ZynCord`. Its settings are saved next
    to it and updates replace it in place, so avoid `Program Files`.
 2. The exe is not code-signed yet, so Windows SmartScreen may stop it the first time:
@@ -107,7 +107,7 @@ Each release has three files:
 
 | File | What it is |
 |---|---|
-| `zyncord-rust.exe` | The app, for Windows 10 and 11 |
+| `ZynCord.exe` | The app, for Windows 10 and 11 |
 | `zyncord-update.json` | Version, size and SHA-256 of the exe, and the release notes |
 | `zyncord-update.json.sig` | The Ed25519 signature of that file |
 
